@@ -1,10 +1,9 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import "./index.css";
-import AppRoutes from "./mainRoutes";
+import MainRoutes from "./mainRoutes";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <AppRoutes />
+    <MainRoutes />
   </React.StrictMode>
 );

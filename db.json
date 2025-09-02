@@ -1,0 +1,10 @@
+{
+  "vendors": [
+    { "id": 1, "name": "Vendor One", "code": "V001", "email": "vendor1@example.com", "phone": "1234567890", "status": "active" },
+    { "id": 2, "name": "Vendor Two", "code": "V002", "email": "vendor2@example.com", "phone": "9876543210", "status": "inactive" },
+    { "id": 3, "name": "Vendor Three", "code": "V003", "email": "vendor3@example.com", "phone": "1112223333", "status": "active" }
+  ],
+  "users": [
+    { "id": 1, "username": "admin", "password": "admin123#" }
+  ]
+}

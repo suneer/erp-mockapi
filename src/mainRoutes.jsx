@@ -1,14 +1,13 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import VendorsList from "./pages/VendorsList";
-import VendorForm from "./pages/VendorForm";
+import Login from "./features/auth/Login";
+import VendorsList from "./features/vendors/VendorsList";
 
-export default function AppRoutes() {
+export default function MainRoutes() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<VendorsList />} />
-        <Route path="/add" element={<VendorForm />} />
-        <Route path="/edit/:id" element={<VendorForm />} />
+        <Route path="/" element={<Login />} />
+        <Route path="/vendors" element={<VendorsList />} />
       </Routes>
     </BrowserRouter>
   );
